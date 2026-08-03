@@ -1,5 +1,5 @@
-# 💫 Hi 👋, I'm Dipayan Dey  
-**MERN Stack Developer | Data Analyst | Tech Enthusiast**
+# 💫 Hi 👋, I'm Dipayan Dey
+**Software Engineer @ VAHYAN LOGISTICS INDIA PVT. LTD. | MERN Stack Developer | Data Analyst | Tech Enthusiast**
 
 📧 **Email:** [deydipayan2006@gmail.com](mailto:deydipayan2006@gmail.com)  
 🤝 Open for **Collaboration, Projects & Internships**
@@ -11,7 +11,7 @@
 ---
 
 ## 👨‍💻 About Me
-
+- 💼 **Currently working as:** Software Engineer at VAHYAN LOGISTICS INDIA PVT. LTD.
 - 🌱 **Currently learning:** DevOps & Cloud Deployment  
 - 👯 **Looking to collaborate on:** MERN Stack / Data Analytics Projects  
 - 🤔 **Need help with:** Open-source & scalable system design  
